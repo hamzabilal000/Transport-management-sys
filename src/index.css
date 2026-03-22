@@ -1,0 +1,50 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: aqua;
+}
+
+#navdiv2{
+  width: 60vw; 
+  display: flex;
+  gap: 40px;
+}
+
+article{
+  background-color: blanchedalmond;
+}
+
+footer{
+  background-color: rgb(163, 110, 214);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#div1{
+  width: 200px;
+  height: 200px;
+  background-color: palevioletred;
+  margin-bottom: 20px;
+}
+
+#recDiv{
+  display: flex;
+  margin: auto;
+  width: 70vw;
+  padding: 10px;
+  margin-bottom: 20px;
+  height: 20vh;
+  background-color: pink;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
